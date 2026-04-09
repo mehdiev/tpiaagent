@@ -1,6 +1,6 @@
 
 def main():
-    print("Hello from ia-agentic!")
+    print("Hello from tpiaagent!")
 
 
 if __name__ == "__main__":
